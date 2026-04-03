@@ -1,0 +1,32 @@
+.speaker-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: var(--surface-hover);
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, transform 0.1s;
+}
+
+.speaker-btn:hover {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.speaker-btn:active {
+  transform: scale(0.95);
+}
+
+.speaker-btn.speaking {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.speaker-icon {
+  flex-shrink: 0;
+}

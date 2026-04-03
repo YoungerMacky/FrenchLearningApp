@@ -1,0 +1,200 @@
+.flashcard-practice {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.flashcard-practice.empty {
+  text-align: center;
+  padding: 2rem;
+}
+
+.practice-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  gap: 0.5rem;
+}
+
+.practice-lesson {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.practice-count {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.flashcard {
+  width: 100%;
+  max-width: 420px;
+  min-height: 220px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  perspective: 1000px;
+}
+
+.flashcard-inner {
+  position: relative;
+  width: 100%;
+  min-height: 220px;
+  transition: transform 0.4s ease;
+  transform-style: preserve-3d;
+  background: var(--surface);
+  border-radius: var(--radius);
+  border: 1px solid var(--surface-hover);
+}
+
+.flashcard-inner.flipped {
+  transform: rotateY(180deg);
+}
+
+.flashcard-front,
+.flashcard-back {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  border-radius: var(--radius);
+}
+
+.flashcard-back {
+  transform: rotateY(180deg);
+  background: var(--surface-hover);
+}
+
+.flashcard-prompt {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  margin: 0 0 0.75rem;
+}
+
+.flashcard-french-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.flashcard-french {
+  font-family: var(--font-serif);
+  font-size: 1.75rem;
+  text-align: center;
+  margin: 0;
+  line-height: 1.3;
+  color: var(--text);
+}
+
+.flashcard-speaker-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.flashcard-speaker-label {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.flashcard-english {
+  font-size: 1.2rem;
+  text-align: center;
+  margin: 0;
+  line-height: 1.4;
+  color: var(--text);
+}
+
+.flashcard-hint {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-top: 0.5rem;
+}
+
+.flashcard-tap {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-top: 1rem;
+}
+
+.rating-buttons {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.rating {
+  padding: 0.65rem 1.25rem;
+  border-radius: var(--radius);
+  font-weight: 600;
+  font-size: 0.9rem;
+  border: none;
+  transition: transform 0.15s, opacity 0.15s;
+}
+
+.rating:hover {
+  transform: scale(1.02);
+}
+
+.rating.again {
+  background: rgba(184, 84, 80, 0.25);
+  color: #e8a5a2;
+}
+
+.rating.good {
+  background: rgba(74, 124, 89, 0.25);
+  color: #8bc49e;
+}
+
+.rating.easy {
+  background: rgba(61, 107, 140, 0.25);
+  color: #7eb8d9;
+}
+
+.btn {
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius);
+  font-size: 0.9rem;
+  font-weight: 600;
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+}
+
+.btn:hover {
+  color: var(--text);
+}
+
+.btn.primary {
+  background: var(--accent);
+  color: var(--bg);
+  margin-top: 1rem;
+}
+
+.btn.primary:hover {
+  filter: brightness(1.1);
+}
+
+.btn.ghost {
+  color: var(--text-muted);
+}
+
+.btn.ghost:hover {
+  color: var(--accent);
+}

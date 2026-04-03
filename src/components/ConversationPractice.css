@@ -1,0 +1,255 @@
+.conversation-practice {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  width: 100%;
+}
+
+.conversation-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.conversation-title {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.conversation-count {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.conversation-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 1.75rem;
+  background: var(--surface);
+  border: 1px solid var(--surface-hover);
+  border-radius: var(--radius);
+  text-align: center;
+}
+
+.conversation-prompt {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  margin: 0 0 0.75rem;
+}
+
+.conversation-english {
+  font-size: 1.1rem;
+  color: var(--text);
+  margin: 0 0 1rem;
+  line-height: 1.4;
+}
+
+.conversation-french-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.conversation-french {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  color: var(--accent);
+  margin: 0;
+  line-height: 1.3;
+}
+
+.conversation-mic {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.mic-hint {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.mic-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.9rem 1.5rem;
+  background: var(--surface);
+  border: 2px solid var(--surface-hover);
+  border-radius: 999px;
+  color: var(--text);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.2s, background 0.2s, transform 0.15s;
+}
+
+.mic-btn:hover:not(:disabled) {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.mic-btn.listening {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.mic-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.mic-icon {
+  flex-shrink: 0;
+}
+
+.conversation-feedback {
+  padding: 1rem 1.25rem;
+  border-radius: var(--radius);
+  text-align: center;
+  max-width: 380px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.conversation-feedback.success {
+  background: rgba(74, 124, 89, 0.2);
+  border: 1px solid var(--good);
+  color: #8bc49e;
+}
+
+.conversation-feedback.retry {
+  background: rgba(201, 162, 39, 0.15);
+  border: 1px solid var(--accent);
+  color: var(--text);
+}
+
+.conversation-feedback.error {
+  background: rgba(184, 84, 80, 0.2);
+  border: 1px solid var(--again);
+  color: #e8a5a2;
+}
+
+.feedback-icon {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.feedback-hint {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.pronunciation-score {
+  width: 100%;
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.score-bar-wrap {
+  height: 8px;
+  background: var(--surface);
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 0.35rem;
+}
+
+.score-bar {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.35s ease;
+}
+
+.score-bar[data-tier="excellent"] {
+  background: var(--good);
+}
+
+.score-bar[data-tier="good"] {
+  background: var(--accent);
+}
+
+.score-bar[data-tier="ok"] {
+  background: #b89b3d;
+}
+
+.score-bar[data-tier="keep-practicing"] {
+  background: var(--again);
+}
+
+.score-value {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.score-tip {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin: 0.25rem 0 0;
+  line-height: 1.35;
+}
+
+.conversation-unsupported {
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  padding: 0 1rem;
+}
+
+.conversation-nav {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.btn {
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius);
+  font-size: 0.9rem;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  font-family: var(--font-sans);
+}
+
+.btn.ghost {
+  background: transparent;
+  color: var(--text-muted);
+}
+
+.btn.ghost:hover {
+  color: var(--accent);
+}
+
+.btn.secondary {
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--surface-hover);
+}
+
+.btn.secondary:hover {
+  border-color: var(--accent-soft);
+}
+
+.btn.primary {
+  background: var(--accent);
+  color: var(--bg);
+}
+
+.btn.primary:hover {
+  filter: brightness(1.1);
+}

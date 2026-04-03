@@ -1,0 +1,77 @@
+.lesson-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.section-title {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin: 0.5rem 0 0;
+}
+
+.lesson-card {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 1rem 1.25rem;
+  background: var(--surface);
+  border: 1px solid transparent;
+  border-radius: var(--radius);
+  color: var(--text);
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.lesson-card:hover {
+  background: var(--surface-hover);
+  border-color: var(--accent-soft);
+}
+
+.lesson-card.conversation-cta {
+  background: linear-gradient(135deg, rgba(61, 107, 140, 0.2), var(--accent-soft));
+  border-color: var(--easy);
+}
+
+.lesson-card.conversation-cta .lesson-card-title {
+  color: #7eb8d9;
+}
+
+.lesson-card.conversation-cta.advanced-cta {
+  background: linear-gradient(135deg, rgba(74, 124, 89, 0.15), rgba(61, 107, 140, 0.2));
+  border-color: var(--good);
+}
+
+.lesson-card.conversation-cta.advanced-cta .lesson-card-title {
+  color: #8bc49e;
+}
+
+.lesson-card.review-cta {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+}
+
+.lesson-card.review-cta .lesson-card-title {
+  color: var(--accent);
+}
+
+.lesson-card-title {
+  display: block;
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin-bottom: 0.2rem;
+}
+
+.lesson-card-desc {
+  display: block;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-bottom: 0.35rem;
+}
+
+.lesson-card-meta {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
